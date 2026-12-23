@@ -1,0 +1,9 @@
+requests
+pydantic
+sqlalchemy
+psycopg[binary]
+fastapi
+uvicorn
+python-dotenv
+pytest
+httpx

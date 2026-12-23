@@ -1,0 +1,3 @@
+[{"home_team": "Bournemouth", "away_team": "Arsenal", "commence_time": "2026-12-26T15:00:00Z",
+  "bookmakers": [{"key": "examplebook", "markets": [{"key": "h2h", "outcomes": [
+    {"name": "Bournemouth", "price": 3.8}, {"name": "Arsenal", "price": 2.0}, {"name": "Draw", "price": 3.4}]}]}]}]

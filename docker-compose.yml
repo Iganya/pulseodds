@@ -1,0 +1,24 @@
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_PASSWORD: localonly
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "postgres"]
+      interval: 3s
+      retries: 10
+  api:
+    build: .
+    ports: ["8000:8000"]
+    environment:
+      DATABASE_URL: postgresql+psycopg://postgres:localonly@db/postgres
+    depends_on:
+      db: {condition: service_healthy}
+  poller:
+    build: .
+    command: python poll.py
+    env_file: .env
+    environment:
+      DATABASE_URL: postgresql+psycopg://postgres:localonly@db/postgres
+    depends_on:
+      api: {condition: service_started}

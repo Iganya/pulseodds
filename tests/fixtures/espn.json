@@ -1,0 +1,4 @@
+{"events": [{"date": "2026-12-26T15:00Z", "status": {"type": {"state": "post"}},
+  "competitions": [{"competitors": [
+    {"homeAway": "home", "score": "2", "team": {"displayName": "AFC Bournemouth"}},
+    {"homeAway": "away", "score": "1", "team": {"displayName": "Arsenal"}}]}]}]}
